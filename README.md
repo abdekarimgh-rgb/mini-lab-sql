@@ -42,3 +42,4 @@ mini-lab-sql/
 1. Créer une base de données et une table avec `CREATE DATABASE` et `CREATE TABLE`.
 2. Ajouter, modifier et supprimer des données avec `INSERT`, `UPDATE` et `DELETE`.
 3. Filtrer et trier les résultats avec `WHERE`, `AND`, `OR`, `ORDER BY` et `LIMIT`.
+# mini-lab-sql
